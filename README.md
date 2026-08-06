@@ -8,7 +8,7 @@ This project helps users organize tasks efficiently while showcasing core front-
 ## 🌐 Live Demo
 
 🔗 **Live Project Link:**  
-👉 [Live Link](https://mansi-99914.github.io/To-Do-List-App/)
+👉 [Live Link](https://to-do-list-fawn-nu.vercel.app/)
 
 
 ## 🚀 Features
